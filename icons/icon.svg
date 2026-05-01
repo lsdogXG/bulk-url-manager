@@ -1,0 +1,19 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景圆角矩形 -->
+  <rect width="128" height="128" rx="16" fill="#4A90E2"/>
+  
+  <!-- 浏览器窗口图标 -->
+  <rect x="20" y="30" width="88" height="68" rx="8" fill="white" stroke="#4A90E2" stroke-width="2"/>
+  
+  <!-- 地址栏 -->
+  <rect x="28" y="38" width="72" height="8" rx="4" fill="#E8F4FD"/>
+  
+  <!-- URL列表线条 -->
+  <rect x="28" y="54" width="60" height="4" rx="2" fill="#4A90E2"/>
+  <rect x="28" y="62" width="48" height="4" rx="2" fill="#4A90E2"/>
+  <rect x="28" y="70" width="56" height="4" rx="2" fill="#4A90E2"/>
+  <rect x="28" y="78" width="44" height="4" rx="2" fill="#4A90E2"/>
+  
+  <!-- 打开按钮 -->
+  <rect x="28" y="86" width="72" height="8" rx="4" fill="#4CAF50"/>
+</svg> 

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="icons/icon48.png" alt="Icon" class="header-icon">
+            <h1>Bulk URL</h1>
+        </div>
+        
+        <div class="input-section">
+            <textarea id="urlInput" placeholder="Enter URLs, one per line..."></textarea>
+        </div>
+        
+        <div class="remember-section">
+            <label>
+                <input type="checkbox" id="rememberList">
+                Remember the list
+            </label>
+        </div>
+        
+        <div class="button-section">
+            <button id="openUrls" class="open-btn">OPEN URLS</button>
+            <button id="clearBtn" class="clear-btn">CLEAR</button>
+        </div>
+        
+        <div class="settings-section">
+            <h3>Other Settings</h3>
+            <div class="radio-group">
+                <label>
+                    <input type="radio" name="openMode" value="newTab" checked>
+                    Open in New Tab (Default)
+                </label>
+                <label>
+                    <input type="radio" name="openMode" value="separateWindow">
+                    Each URL in a Separate Window
+                </label>
+                <label>
+                    <input type="radio" name="openMode" value="groupByDomain">
+                    Groups URLs by Domains
+                </label>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>By : Rana Code Labs</p>
+            <a href="#" id="supportDeveloper">Support Developer ($)</a>
+        </div>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html> 

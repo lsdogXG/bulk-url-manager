@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Bulk URL Manager",
+  "version": "1.0",
+  "description": "Open multiple URLs at once with various options",
+  "permissions": [
+    "tabs",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Bulk URL Manager"
+  }
+} 
